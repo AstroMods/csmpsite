@@ -34,3 +34,5 @@ Then open `http://localhost:8080`.
 - Add your actual staff names and screenshots.
 - Review and customize the starter rules/features so they accurately describe your server.
 - Confirm the Bedrock port and Java/Bedrock compatibility on your server.
+
+The uploaded in-game landscape is included as `assets/clearly-world-background.webp` and is used as the cinematic page background.
