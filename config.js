@@ -17,11 +17,11 @@ window.CLEARLY_CONFIG = {
   status: {
     // mcsrvstat.us supports Java and Bedrock status endpoints.
     javaApi: "https://api.mcsrvstat.us/3/play.clearlysmp.fun",
-    bedrockApi: "https://api.mcsrvstat.us/ bedrock/3/play.clearlysmp.fun:3419".replace(" ", ""),
+    bedrockApi: "https://api.mcsrvstat.us/bedrock/3/play.clearlysmp.fun:3419".replace(" ", ""),
     refreshMs: 60000
   },
   links: {
-    discord: "https://discord.gg/REPLACE-ME",
+    discord: "https://dc.clearlysmp.fun",
     store: "",
     map: ""
   },
