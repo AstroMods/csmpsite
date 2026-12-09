@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06152f">
+  <meta name="description" content="Build your story in a community made for creativity, exploration, and unforgettable moments.">
+  <title>Home | Clearly SMP</title>
+  <link rel="icon" type="image/webp" href="assets/clearly-smp-logo.webp">
+  <link rel="stylesheet" href="index.css">
+  <script src="config.js" defer></script>
+  <script src="index.js" defer></script>
+</head>
+<body data-page="index">
+<header class="topbar"><div class="container nav-wrap">
+  <a class="brand" href="index.html"><img src="assets/clearly-smp-logo.webp" alt="Clearly SMP logo"><span>Clearly<span> SMP</span></span></a>
+  <nav class="nav-links" id="site-nav" aria-label="Main navigation"><a href="index.html" class="active" aria-current="page">Home</a><a href="about.html" class="" >About</a><a href="features.html" class="" >Features</a><a href="rules.html" class="" >Rules</a><a href="join.html" class="" >How to Join</a><a href="staff.html" class="" >Staff</a><a href="gallery.html" class="" >Gallery</a></nav>
+  <a class="nav-cta" href="join.html">Join the server ↗</a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">☰</button>
+</div></header>
+<main>
+<section class="hero"><div class="container"><div class="hero-content">
+<span class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</span><h1>A WORLD<br><span>ABOVE THE ORDINARY.</span></h1><p>Build your story in a community made for creativity, exploration, and unforgettable moments.</p>
+<div class="hero-actions"><a class="btn" href="join.html">Explore how to join <span aria-hidden="true">→</span></a><button class="btn secondary" data-copy="java">Copy Java IP</button></div>
+<div class="server-pill"><span class="dot" id="status-dot"></span><span id="server-status">Checking server status…</span></div>
+</div></div></section>
+<section class="section"><div class="container">
+<div class="section-head reveal"><span class="eyebrow">THE SERVER AT A GLANCE</span><h2>Come find your <span class="gradient-text">place in the clouds.</span></h2><p>Everything you need to know before your next adventure.</p></div>
+<div class="status-grid reveal">
+<div class="glass status-card"><div class="status-label">Server address · Java</div><div class="copy-row"><div class="status-value copy-address" data-address="java">play.clearlysmp.fun</div><button class="copy-btn" data-copy="java">Copy</button></div></div>
+<div class="glass status-card"><div class="status-label">Server address · Bedrock</div><div class="copy-row"><div class="status-value copy-address" data-address="bedrock">play.clearlysmp.fun</div><button class="copy-btn" data-copy="bedrock">Copy</button></div><div class="status-label">Port: <span data-bedrock-port>3419</span></div></div>
+<div class="glass status-card"><div class="status-label">Players online</div><div class="status-value" id="player-count">—</div><div class="status-label" id="player-capacity">Live server information</div></div>
+</div></div></section>
+<section class="section"><div class="container split"><div class="reveal"><span class="eyebrow">WELCOME TO CLEARLY</span><h2 style="font-size:clamp(2.2rem,5vw,3.7rem)">A community built around <span class="gradient-text">your adventure.</span></h2><p class="muted">A place to build big, explore farther, and make every block count. Whether you're a seasoned builder or joining your first survival world, there's a place for you here.</p><a class="btn" href="about.html">Discover Clearly SMP</a></div><div class="art-panel reveal" role="img" aria-label="Clearly SMP cloud kingdom artwork"></div></div></section>
+<section class="section"><div class="container"><div class="section-head reveal"><span class="eyebrow">MAKE YOUR MARK</span><h2>More than just <span class="gradient-text">survival.</span></h2><p>Bring your ideas, find your people, and turn a new world into your home.</p></div><div class="grid">
+<div class="glass card reveal"><div class="card-icon">☁</div><h3>Find your home</h3><p>Settle in, build your base, and create a place that's unmistakably yours.</p></div>
+<div class="glass card reveal"><div class="card-icon">✦</div><h3>Explore further</h3><p>Head beyond the horizon and discover what the world has waiting for you.</p></div>
+<div class="glass card reveal"><div class="card-icon">◇</div><h3>Build together</h3><p>Team up with other players and turn ambitious ideas into shared creations.</p></div>
+</div></div></section>
+<section class="section"><div class="container glass card reveal" style="text-align:center;padding:42px"><span class="eyebrow">THE WORLD IS WAITING</span><h2 style="font-size:clamp(2rem,5vw,3.4rem)">Ready to make it <span class="gradient-text">Clearly yours?</span></h2><p class="muted">Join on Java or Bedrock and start your next chapter.</p><a class="btn" href="join.html">Get started →</a></div></section></main>
+<footer class="footer"><div class="container footer-row"><div><a class="brand" href="index.html"><img src="assets/clearly-smp-logo.webp" alt=""><span>Clearly<span> SMP</span></span></a><p>© <span data-year>2026</span> Clearly SMP. Built for the community.</p></div><div class="footer-links"><a href="rules.html">Rules</a><a href="join.html">How to Join</a><a href="#" data-discord>Discord ↗</a></div></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard!</div>
+</body></html>
