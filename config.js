@@ -12,12 +12,12 @@ window.CLEARLY_CONFIG = {
   },
   servers: {
     java: { label: "Java Edition", address: "play.clearlysmp.fun" },
-    bedrock: { label: "Bedrock Edition", address: "play.clearlysmp.fun", port: 3419 }
+    bedrock: { label: "Bedrock Edition", address: "play.clearlysmp.fun", port: 5770 }
   },
   status: {
     // mcsrvstat.us supports Java and Bedrock status endpoints.
     javaApi: "https://api.mcsrvstat.us/3/play.clearlysmp.fun",
-    bedrockApi: "https://api.mcsrvstat.us/ bedrock/3/play.clearlysmp.fun:3419".replace(" ", ""),
+    bedrockApi: "https://api.mcsrvstat.us/ bedrock/3/play.clearlysmp.fun:5770".replace(" ", ""),
     refreshMs: 60000
   },
   links: {
